@@ -14,7 +14,7 @@ A responsive, static wedding invitation website for **Dr. Davuluri Ratna Deepika
 - Google Maps direction links
 - Downloadable calendar event (.ics)
 - WhatsApp RSVP and guestbook message handoff
-- Optional background music
+- background music
 
 ## Publish with GitHub Pages
 1. Open **Settings → Pages** in this repository.
